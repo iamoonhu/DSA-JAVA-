@@ -2,31 +2,26 @@ class Solution {
 
     public int uniquePaths(int m, int n) {
         int[][] dp= new int[m][n];
-        for(int[] row: dp){
-            Arrays.fill(row,-1);
-        }
-        return DFS(dp,0, 0, m, n);
-    }
+        dp[m-1][n-1]=1;
+        for(int i=m-1;i>=0;i--){
+            for(int j=n-1;j>=0;j--){
+                if(i==m-1 && j==n-1) continue;
+                
+                int down = 0;
+                int right = 0;
 
-    static int DFS(int[][] dp, int row, int col, int m, int n) {
+                if(i+1<m){
+                     down=dp[i+1][j];
+                }
+                if(j+1<n){
+                    right=dp[i][j+1];
+                }
 
-        
-        if (row == m - 1 && col == n - 1) {
-            return 1;
+                dp[i][j]=down+right;
+            }
         }
 
-        if (row >= m || col >= n) {
-            return 0;
-        }
+        return dp[0][0];
        
-        if(dp[row][col]!=-1) return dp[row][col];
-
-
-        int down= DFS(dp,row+1,col,m,n);
-        int right=DFS(dp,row,col+1,m,n);
-
-        dp[row][col]=down+right;
-
-        return dp[row][col];
     }
 }
