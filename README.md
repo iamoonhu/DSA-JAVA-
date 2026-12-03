@@ -17,6 +17,7 @@ T/C 0(Log(n))
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
 | [0864-image-overlap](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0864-image-overlap) |
 | [1073-number-of-enclaves](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1073-number-of-enclaves) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1463-cherry-pickup-ii) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3799-unique-3-digit-even-numbers](https://github.com/iamoonhu/DSA-JAVA-/tree/master/3799-unique-3-digit-even-numbers) |
@@ -58,6 +59,7 @@ T/C 0(Log(n))
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
 | [0864-image-overlap](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0864-image-overlap) |
 | [1073-number-of-enclaves](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1073-number-of-enclaves) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1463-cherry-pickup-ii) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/iamoonhu/DSA-JAVA-/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Depth-First Search
@@ -114,6 +116,7 @@ T/C 0(Log(n))
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0678-valid-parenthesis-string) |
 | [0977-distinct-subsequences-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0977-distinct-subsequences-ii) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1463-cherry-pickup-ii) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
