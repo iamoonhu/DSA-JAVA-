@@ -18,6 +18,7 @@ T/C 0(Log(n))
 | [0213-house-robber-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0213-house-robber-ii) |
 | [0503-next-greater-element-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0864-image-overlap](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0864-image-overlap) |
 | [1073-number-of-enclaves](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1073-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -121,6 +122,7 @@ T/C 0(Log(n))
 | [0213-house-robber-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0213-house-robber-ii) |
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0977-distinct-subsequences-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0977-distinct-subsequences-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/1463-cherry-pickup-ii) |
@@ -222,6 +224,7 @@ T/C 0(Log(n))
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0678-valid-parenthesis-string](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/iamoonhu/DSA-JAVA-/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Bracket Sequences
 |  |
