@@ -17,6 +17,7 @@ T/C 0(Log(n))
 | [0200-number-of-islands](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0416-partition-equal-subset-sum](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0416-partition-equal-subset-sum) |
 | [0503-next-greater-element-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0503-next-greater-element-ii) |
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -124,6 +125,7 @@ T/C 0(Log(n))
 | [0198-house-robber](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
+| [0416-partition-equal-subset-sum](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -256,4 +258,12 @@ T/C 0(Log(n))
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0070-climbing-stairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/iamoonhu/DSA-JAVA-/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
